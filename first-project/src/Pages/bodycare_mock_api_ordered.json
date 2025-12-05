@@ -1,0 +1,877 @@
+[
+
+  
+  {
+    "id": "skin-care-1",
+    "category": "Skin Care",
+    "name": "Skin Care Product 1",
+    "description": "This is a premium quality skin care product number 1.",
+    "price": 444,
+    "size": "75ml",
+    "rating": 3.6,
+    "reviews": 484,
+    "image": "https://example.com/images/skin-care-1.jpg",
+    "offers": [
+      "Flat \u20b9100 off on combo",
+      "20% Off on first purchase"
+    ]
+  },
+
+  {
+    "id": "skin-care-2",
+    "category": "Skin Care",
+    "name": "Skin Care Product 2",
+    "description": "This is a premium quality skin care product number 2.",
+    "price": 686,
+    "size": "50ml",
+    "rating": 4.3,
+    "reviews": 1795,
+    "image": "https://example.com/images/skin-care-2.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "skin-care-3",
+    "category": "Skin Care",
+    "name": "Skin Care Product 3",
+    "description": "This is a premium quality skin care product number 3.",
+    "price": 936,
+    "size": "50ml",
+    "rating": 3.5,
+    "reviews": 954,
+    "image": "https://example.com/images/skin-care-3.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "skin-care-4",
+    "category": "Skin Care",
+    "name": "Skin Care Product 4",
+    "description": "This is a premium quality skin care product number 4.",
+    "price": 578,
+    "size": "50ml",
+    "rating": 3.7,
+    "reviews": 5586,
+    "image": "https://example.com/images/skin-care-4.jpg",
+    "offers": [
+      "Free Jute Bag on 2+",
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "skin-care-5",
+    "category": "Skin Care",
+    "name": "Skin Care Product 5",
+    "description": "This is a premium quality skin care product number 5.",
+    "price": 697,
+    "size": "50ml",
+    "rating": 3.6,
+    "reviews": 3330,
+    "image": "https://example.com/images/skin-care-5.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free",
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "skin-care-6",
+    "category": "Skin Care",
+    "name": "Skin Care Product 6",
+    "description": "This is a premium quality skin care product number 6.",
+    "price": 569,
+    "size": "60ml",
+    "rating": 4.6,
+    "reviews": 4271,
+    "image": "https://example.com/images/skin-care-6.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "skin-care-7",
+    "category": "Skin Care",
+    "name": "Skin Care Product 7",
+    "description": "This is a premium quality skin care product number 7.",
+    "price": 1407,
+    "size": "100ml",
+    "rating": 4.3,
+    "reviews": 392,
+    "image": "https://example.com/images/skin-care-7.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "skin-care-8",
+    "category": "Skin Care",
+    "name": "Skin Care Product 8",
+    "description": "This is a premium quality skin care product number 8.",
+    "price": 1213,
+    "size": "50ml",
+    "rating": 4.2,
+    "reviews": 6413,
+    "image": "https://example.com/images/skin-care-8.jpg",
+    "offers": [
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "skin-care-9",
+    "category": "Skin Care",
+    "name": "Skin Care Product 9",
+    "description": "This is a premium quality skin care product number 9.",
+    "price": 816,
+    "size": "50ml",
+    "rating": 4.6,
+    "reviews": 5597,
+    "image": "https://example.com/images/skin-care-9.jpg",
+    "offers": [
+      "Flat \u20b9100 off on combo",
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "skin-care-10",
+    "category": "Skin Care",
+    "name": "Skin Care Product 10",
+    "description": "This is a premium quality skin care product number 10.",
+    "price": 1420,
+    "size": "50ml",
+    "rating": 4.3,
+    "reviews": 1171,
+    "image": "https://example.com/images/skin-care-10.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "skin-care-11",
+    "category": "Skin Care",
+    "name": "Skin Care Product 11",
+    "description": "This is a premium quality skin care product number 11.",
+    "price": 1034,
+    "size": "75ml",
+    "rating": 3.6,
+    "reviews": 5580,
+    "image": "https://example.com/images/skin-care-11.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "skin-care-12",
+    "category": "Skin Care",
+    "name": "Skin Care Product 12",
+    "description": "This is a premium quality skin care product number 12.",
+    "price": 1094,
+    "size": "50ml",
+    "rating": 3.6,
+    "reviews": 4773,
+    "image": "https://example.com/images/skin-care-12.jpg",
+    "offers": [
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "skin-care-13",
+    "category": "Skin Care",
+    "name": "Skin Care Product 13",
+    "description": "This is a premium quality skin care product number 13.",
+    "price": 1123,
+    "size": "75ml",
+    "rating": 4.7,
+    "reviews": 1259,
+    "image": "https://example.com/images/skin-care-13.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free",
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "skin-care-14",
+    "category": "Skin Care",
+    "name": "Skin Care Product 14",
+    "description": "This is a premium quality skin care product number 14.",
+    "price": 1188,
+    "size": "50ml",
+    "rating": 4.2,
+    "reviews": 2191,
+    "image": "https://example.com/images/skin-care-14.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "skin-care-15",
+    "category": "Skin Care",
+    "name": "Skin Care Product 15",
+    "description": "This is a premium quality skin care product number 15.",
+    "price": 1063,
+    "size": "50ml",
+    "rating": 3.8,
+    "reviews": 7290,
+    "image": "https://example.com/images/skin-care-15.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "fragrance-16",
+    "category": "Fragrance",
+    "name": "Fragrance Product 1",
+    "description": "This is a premium quality fragrance product number 1.",
+    "price": 1394,
+    "size": "100ml",
+    "rating": 3.5,
+    "reviews": 2303,
+    "image": "https://example.com/images/fragrance-16.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "fragrance-17",
+    "category": "Fragrance",
+    "name": "Fragrance Product 2",
+    "description": "This is a premium quality fragrance product number 2.",
+    "price": 980,
+    "size": "30ml",
+    "rating": 4.2,
+    "reviews": 7022,
+    "image": "https://example.com/images/fragrance-17.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "fragrance-18",
+    "category": "Fragrance",
+    "name": "Fragrance Product 3",
+    "description": "This is a premium quality fragrance product number 3.",
+    "price": 430,
+    "size": "75ml",
+    "rating": 3.6,
+    "reviews": 3963,
+    "image": "https://example.com/images/fragrance-18.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "fragrance-19",
+    "category": "Fragrance",
+    "name": "Fragrance Product 4",
+    "description": "This is a premium quality fragrance product number 4.",
+    "price": 749,
+    "size": "30ml",
+    "rating": 3.8,
+    "reviews": 7740,
+    "image": "https://example.com/images/fragrance-19.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "fragrance-20",
+    "category": "Fragrance",
+    "name": "Fragrance Product 5",
+    "description": "This is a premium quality fragrance product number 5.",
+    "price": 1156,
+    "size": "30ml",
+    "rating": 3.5,
+    "reviews": 4046,
+    "image": "https://example.com/images/fragrance-20.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "fragrance-21",
+    "category": "Fragrance",
+    "name": "Fragrance Product 6",
+    "description": "This is a premium quality fragrance product number 6.",
+    "price": 979,
+    "size": "30ml",
+    "rating": 4.7,
+    "reviews": 1860,
+    "image": "https://example.com/images/fragrance-21.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "fragrance-22",
+    "category": "Fragrance",
+    "name": "Fragrance Product 7",
+    "description": "This is a premium quality fragrance product number 7.",
+    "price": 1394,
+    "size": "50ml",
+    "rating": 4.2,
+    "reviews": 246,
+    "image": "https://example.com/images/fragrance-22.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "fragrance-23",
+    "category": "Fragrance",
+    "name": "Fragrance Product 8",
+    "description": "This is a premium quality fragrance product number 8.",
+    "price": 987,
+    "size": "100ml",
+    "rating": 4.3,
+    "reviews": 2732,
+    "image": "https://example.com/images/fragrance-23.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "fragrance-24",
+    "category": "Fragrance",
+    "name": "Fragrance Product 9",
+    "description": "This is a premium quality fragrance product number 9.",
+    "price": 1130,
+    "size": "100ml",
+    "rating": 4.2,
+    "reviews": 3524,
+    "image": "https://example.com/images/fragrance-24.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "fragrance-25",
+    "category": "Fragrance",
+    "name": "Fragrance Product 10",
+    "description": "This is a premium quality fragrance product number 10.",
+    "price": 615,
+    "size": "50ml",
+    "rating": 4.0,
+    "reviews": 3250,
+    "image": "https://example.com/images/fragrance-25.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "fragrance-26",
+    "category": "Fragrance",
+    "name": "Fragrance Product 11",
+    "description": "This is a premium quality fragrance product number 11.",
+    "price": 1111,
+    "size": "60ml",
+    "rating": 4.5,
+    "reviews": 2208,
+    "image": "https://example.com/images/fragrance-26.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "fragrance-27",
+    "category": "Fragrance",
+    "name": "Fragrance Product 12",
+    "description": "This is a premium quality fragrance product number 12.",
+    "price": 1158,
+    "size": "50ml",
+    "rating": 4.8,
+    "reviews": 3929,
+    "image": "https://example.com/images/fragrance-27.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "fragrance-28",
+    "category": "Fragrance",
+    "name": "Fragrance Product 13",
+    "description": "This is a premium quality fragrance product number 13.",
+    "price": 514,
+    "size": "50ml",
+    "rating": 4.7,
+    "reviews": 1532,
+    "image": "https://example.com/images/fragrance-28.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "fragrance-29",
+    "category": "Fragrance",
+    "name": "Fragrance Product 14",
+    "description": "This is a premium quality fragrance product number 14.",
+    "price": 499,
+    "size": "60ml",
+    "rating": 3.6,
+    "reviews": 2838,
+    "image": "https://example.com/images/fragrance-29.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "fragrance-30",
+    "category": "Fragrance",
+    "name": "Fragrance Product 15",
+    "description": "This is a premium quality fragrance product number 15.",
+    "price": 744,
+    "size": "30ml",
+    "rating": 4.8,
+    "reviews": 4125,
+    "image": "https://example.com/images/fragrance-30.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "hair-care-31",
+    "category": "Hair Care",
+    "name": "Hair Care Product 1",
+    "description": "This is a premium quality hair care product number 1.",
+    "price": 1434,
+    "size": "100ml",
+    "rating": 4.7,
+    "reviews": 1801,
+    "image": "https://example.com/images/hair-care-31.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "hair-care-32",
+    "category": "Hair Care",
+    "name": "Hair Care Product 2",
+    "description": "This is a premium quality hair care product number 2.",
+    "price": 594,
+    "size": "30ml",
+    "rating": 4.3,
+    "reviews": 1168,
+    "image": "https://example.com/images/hair-care-32.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "hair-care-33",
+    "category": "Hair Care",
+    "name": "Hair Care Product 3",
+    "description": "This is a premium quality hair care product number 3.",
+    "price": 1364,
+    "size": "50ml",
+    "rating": 5.0,
+    "reviews": 7604,
+    "image": "https://example.com/images/hair-care-33.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-34",
+    "category": "Hair Care",
+    "name": "Hair Care Product 4",
+    "description": "This is a premium quality hair care product number 4.",
+    "price": 1434,
+    "size": "30ml",
+    "rating": 3.8,
+    "reviews": 6621,
+    "image": "https://example.com/images/hair-care-34.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-35",
+    "category": "Hair Care",
+    "name": "Hair Care Product 5",
+    "description": "This is a premium quality hair care product number 5.",
+    "price": 696,
+    "size": "50ml",
+    "rating": 4.9,
+    "reviews": 6841,
+    "image": "https://example.com/images/hair-care-35.jpg",
+    "offers": [
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "hair-care-36",
+    "category": "Hair Care",
+    "name": "Hair Care Product 6",
+    "description": "This is a premium quality hair care product number 6.",
+    "price": 664,
+    "size": "75ml",
+    "rating": 4.9,
+    "reviews": 897,
+    "image": "https://example.com/images/hair-care-36.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-37",
+    "category": "Hair Care",
+    "name": "Hair Care Product 7",
+    "description": "This is a premium quality hair care product number 7.",
+    "price": 633,
+    "size": "75ml",
+    "rating": 4.8,
+    "reviews": 5633,
+    "image": "https://example.com/images/hair-care-37.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "hair-care-38",
+    "category": "Hair Care",
+    "name": "Hair Care Product 8",
+    "description": "This is a premium quality hair care product number 8.",
+    "price": 848,
+    "size": "60ml",
+    "rating": 4.7,
+    "reviews": 607,
+    "image": "https://example.com/images/hair-care-38.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-39",
+    "category": "Hair Care",
+    "name": "Hair Care Product 9",
+    "description": "This is a premium quality hair care product number 9.",
+    "price": 1446,
+    "size": "60ml",
+    "rating": 4.3,
+    "reviews": 7786,
+    "image": "https://example.com/images/hair-care-39.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-40",
+    "category": "Hair Care",
+    "name": "Hair Care Product 10",
+    "description": "This is a premium quality hair care product number 10.",
+    "price": 1250,
+    "size": "100ml",
+    "rating": 4.7,
+    "reviews": 1396,
+    "image": "https://example.com/images/hair-care-40.jpg",
+    "offers": [
+      "Free Jute Bag on 2+",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "hair-care-41",
+    "category": "Hair Care",
+    "name": "Hair Care Product 11",
+    "description": "This is a premium quality hair care product number 11.",
+    "price": 954,
+    "size": "30ml",
+    "rating": 4.9,
+    "reviews": 129,
+    "image": "https://example.com/images/hair-care-41.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "hair-care-42",
+    "category": "Hair Care",
+    "name": "Hair Care Product 12",
+    "description": "This is a premium quality hair care product number 12.",
+    "price": 516,
+    "size": "50ml",
+    "rating": 4.8,
+    "reviews": 3509,
+    "image": "https://example.com/images/hair-care-42.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "hair-care-43",
+    "category": "Hair Care",
+    "name": "Hair Care Product 13",
+    "description": "This is a premium quality hair care product number 13.",
+    "price": 1174,
+    "size": "60ml",
+    "rating": 3.9,
+    "reviews": 4239,
+    "image": "https://example.com/images/hair-care-43.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "hair-care-44",
+    "category": "Hair Care",
+    "name": "Hair Care Product 14",
+    "description": "This is a premium quality hair care product number 14.",
+    "price": 322,
+    "size": "60ml",
+    "rating": 4.3,
+    "reviews": 3469,
+    "image": "https://example.com/images/hair-care-44.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "hair-care-45",
+    "category": "Hair Care",
+    "name": "Hair Care Product 15",
+    "description": "This is a premium quality hair care product number 15.",
+    "price": 1145,
+    "size": "75ml",
+    "rating": 4.7,
+    "reviews": 7422,
+    "image": "https://example.com/images/hair-care-45.jpg",
+    "offers": [
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "face-care-46",
+    "category": "Face Care",
+    "name": "Face Care Product 1",
+    "description": "This is a premium quality face care product number 1.",
+    "price": 702,
+    "size": "100ml",
+    "rating": 3.8,
+    "reviews": 5307,
+    "image": "https://example.com/images/face-care-46.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-47",
+    "category": "Face Care",
+    "name": "Face Care Product 2",
+    "description": "This is a premium quality face care product number 2.",
+    "price": 446,
+    "size": "30ml",
+    "rating": 4.0,
+    "reviews": 6964,
+    "image": "https://example.com/images/face-care-47.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "face-care-48",
+    "category": "Face Care",
+    "name": "Face Care Product 3",
+    "description": "This is a premium quality face care product number 3.",
+    "price": 809,
+    "size": "75ml",
+    "rating": 3.7,
+    "reviews": 4638,
+    "image": "https://example.com/images/face-care-48.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "face-care-49",
+    "category": "Face Care",
+    "name": "Face Care Product 4",
+    "description": "This is a premium quality face care product number 4.",
+    "price": 1121,
+    "size": "60ml",
+    "rating": 3.9,
+    "reviews": 2392,
+    "image": "https://example.com/images/face-care-49.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free",
+      "10% Cashback on prepaid orders"
+    ]
+  },
+  {
+    "id": "face-care-50",
+    "category": "Face Care",
+    "name": "Face Care Product 5",
+    "description": "This is a premium quality face care product number 5.",
+    "price": 552,
+    "size": "30ml",
+    "rating": 4.6,
+    "reviews": 6561,
+    "image": "https://example.com/images/face-care-50.jpg",
+    "offers": [
+      "Free Jute Bag on 2+",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-51",
+    "category": "Face Care",
+    "name": "Face Care Product 6",
+    "description": "This is a premium quality face care product number 6.",
+    "price": 1172,
+    "size": "75ml",
+    "rating": 3.6,
+    "reviews": 2255,
+    "image": "https://example.com/images/face-care-51.jpg",
+    "offers": [
+      "Free Jute Bag on 2+",
+      "Flat \u20b9100 off on combo"
+    ]
+  },
+  {
+    "id": "face-care-52",
+    "category": "Face Care",
+    "name": "Face Care Product 7",
+    "description": "This is a premium quality face care product number 7.",
+    "price": 930,
+    "size": "30ml",
+    "rating": 4.0,
+    "reviews": 1378,
+    "image": "https://example.com/images/face-care-52.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-53",
+    "category": "Face Care",
+    "name": "Face Care Product 8",
+    "description": "This is a premium quality face care product number 8.",
+    "price": 1000,
+    "size": "75ml",
+    "rating": 4.9,
+    "reviews": 4819,
+    "image": "https://example.com/images/face-care-53.jpg",
+    "offers": [
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "face-care-54",
+    "category": "Face Care",
+    "name": "Face Care Product 9",
+    "description": "This is a premium quality face care product number 9.",
+    "price": 636,
+    "size": "100ml",
+    "rating": 4.5,
+    "reviews": 424,
+    "image": "https://example.com/images/face-care-54.jpg",
+    "offers": [
+      "10% Cashback on prepaid orders",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-55",
+    "category": "Face Care",
+    "name": "Face Care Product 10",
+    "description": "This is a premium quality face care product number 10.",
+    "price": 400,
+    "size": "75ml",
+    "rating": 4.2,
+    "reviews": 7485,
+    "image": "https://example.com/images/face-care-55.jpg",
+    "offers": [
+      "Buy 1 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-56",
+    "category": "Face Care",
+    "name": "Face Care Product 11",
+    "description": "This is a premium quality face care product number 11.",
+    "price": 1465,
+    "size": "100ml",
+    "rating": 4.6,
+    "reviews": 7910,
+    "image": "https://example.com/images/face-care-56.jpg",
+    "offers": [
+      "Flat \u20b9100 off on combo",
+      "20% Off on first purchase"
+    ]
+  },
+  {
+    "id": "face-care-57",
+    "category": "Face Care",
+    "name": "Face Care Product 12",
+    "description": "This is a premium quality face care product number 12.",
+    "price": 377,
+    "size": "75ml",
+    "rating": 4.6,
+    "reviews": 5763,
+    "image": "https://example.com/images/face-care-57.jpg",
+    "offers": [
+      "20% Off on first purchase",
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-58",
+    "category": "Face Care",
+    "name": "Face Care Product 13",
+    "description": "This is a premium quality face care product number 13.",
+    "price": 1099,
+    "size": "30ml",
+    "rating": 4.6,
+    "reviews": 2710,
+    "image": "https://example.com/images/face-care-58.jpg",
+    "offers": [
+      "Free Jute Bag on 2+"
+    ]
+  },
+  {
+    "id": "face-care-59",
+    "category": "Face Care",
+    "name": "Face Care Product 14",
+    "description": "This is a premium quality face care product number 14.",
+    "price": 326,
+    "size": "50ml",
+    "rating": 3.9,
+    "reviews": 5771,
+    "image": "https://example.com/images/face-care-59.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  },
+  {
+    "id": "face-care-60",
+    "category": "Face Care",
+    "name": "Face Care Product 15",
+    "description": "This is a premium quality face care product number 15.",
+    "price": 336,
+    "size": "100ml",
+    "rating": 3.7,
+    "reviews": 1198,
+    "image": "https://example.com/images/face-care-60.jpg",
+    "offers": [
+      "Buy 2 Get 1 Free"
+    ]
+  }
+]
